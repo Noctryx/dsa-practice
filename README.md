@@ -43,4 +43,20 @@ Started: 2026-10-18
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Noctryx/dsa-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
+## Math
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Noctryx/dsa-practice/tree/master/0672-bulb-switcher-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Noctryx/dsa-practice/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Noctryx/dsa-practice/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Noctryx/dsa-practice/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
