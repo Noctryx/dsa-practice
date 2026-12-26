@@ -29,6 +29,7 @@ Started: 2026-10-18
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Noctryx/dsa-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Noctryx/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/Noctryx/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -39,6 +40,7 @@ Started: 2026-10-18
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Noctryx/dsa-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Noctryx/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/Noctryx/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -59,4 +61,12 @@ Started: 2026-10-18
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Noctryx/dsa-practice/tree/master/0672-bulb-switcher-ii) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Noctryx/dsa-practice/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Noctryx/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
