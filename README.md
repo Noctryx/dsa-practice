@@ -49,6 +49,7 @@ Started: 2026-10-18
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Noctryx/dsa-practice/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/Noctryx/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -69,4 +70,9 @@ Started: 2026-10-18
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Noctryx/dsa-practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Noctryx/dsa-practice/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Noctryx/dsa-practice/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
