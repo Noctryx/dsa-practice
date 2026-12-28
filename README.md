@@ -30,6 +30,7 @@ Started: 2026-10-18
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Noctryx/dsa-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Noctryx/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3842-toggle-light-bulbs](https://github.com/Noctryx/dsa-practice/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Noctryx/dsa-practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -75,4 +76,8 @@ Started: 2026-10-18
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Noctryx/dsa-practice/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Noctryx/dsa-practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
